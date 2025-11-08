@@ -1,0 +1,32 @@
+❯ php artisan route:list
+
+  GET|HEAD   / ............................................................................................................... 
+  POST       imagenes .................................................................. images.store › ImagenController@store
+  GET|HEAD   login ............................................................................. login › LoginController@index
+  POST       login ..................................................................................... LoginController@store
+  POST       logout .......................................................................... logout › LogoutController@store
+  POST       perfil/index .............................................................. perfil.store › PerfilController@store  
+  POST       post .......................................................................... post.store › PostController@store  
+  GET|HEAD   post/create ................................................................. post.create › PostController@create  
+  DELETE     post/{post} ............................................................... post.destroy › PostController@destroy  
+  POST       post/{post}/likes ....................................................... post.likes.store › LikeController@store  
+  DELETE     post/{post}/likes ................................................... post.likes.destroy › LikeController@destroy  
+  GET|HEAD   register .................................................................... register › RegisterController@index  
+  POST       register ............................................................................... RegisterController@store  
+  GET|HEAD   sanctum/csrf-cookie ........................... sanctum.csrf-cookie › Laravel\Sanctum › CsrfCookieController@show  
+  GET|HEAD   storage/{path} .................................................................................... storage.local  
+  GET|HEAD   up ..............................................................................................................  
+  GET|HEAD   {user} ........................................................................ post.index › PostController@index  
+  GET|HEAD   {user}/editar-perfil ...................................................... perfil.index › PerfilController@index  
+  POST       {user}/editar-perfil ...................................................... perfil.store › PerfilController@store  
+  GET|HEAD   {user}/post/{post} .............................................................. post.show › PostController@show  
+  POST       {user}/post/{post} ............................................... comentarios.store › ComentarioController@store  
+
+                                                                                                           Showing [21] routes  
+
+   ~\Desktop\devstagram                                                                                         08:47:37 
+❯
+
+
+
+
